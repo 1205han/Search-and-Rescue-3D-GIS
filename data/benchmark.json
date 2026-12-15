@@ -1,0 +1,96 @@
+{
+  "synthetic": true,
+  "description": "同一合成 DEM、候选集、半径3200m、高度8m、预算30、步长2，计时为当次运行环境结果",
+  "results": [
+    {
+      "count": 2,
+      "algorithm": "elevation",
+      "coverage": 6.4,
+      "weightedCoverage": 11.556627304291244,
+      "overlap": 1.12,
+      "cost": 2.8,
+      "elapsedMs": 13,
+      "selectedIds": "OP-01|OP-02"
+    },
+    {
+      "count": 2,
+      "algorithm": "greedy",
+      "coverage": 38.24,
+      "weightedCoverage": 42.57437064122375,
+      "overlap": 0,
+      "cost": 5.7,
+      "elapsedMs": 5,
+      "selectedIds": "OP-07|OP-10"
+    },
+    {
+      "count": 2,
+      "algorithm": "greedy-swap",
+      "coverage": 38.24,
+      "weightedCoverage": 42.57437064122375,
+      "overlap": 0,
+      "cost": 5.7,
+      "elapsedMs": 5,
+      "selectedIds": "OP-07|OP-10"
+    },
+    {
+      "count": 4,
+      "algorithm": "elevation",
+      "coverage": 32.96,
+      "weightedCoverage": 37.54585263320397,
+      "overlap": 8,
+      "cost": 8,
+      "elapsedMs": 5,
+      "selectedIds": "OP-01|OP-02|OP-03|OP-04"
+    },
+    {
+      "count": 4,
+      "algorithm": "greedy",
+      "coverage": 59.36,
+      "weightedCoverage": 62.21608005869682,
+      "overlap": 12.32,
+      "cost": 12.1,
+      "elapsedMs": 5,
+      "selectedIds": "OP-07|OP-10|OP-13|OP-12"
+    },
+    {
+      "count": 4,
+      "algorithm": "greedy-swap",
+      "coverage": 59.36,
+      "weightedCoverage": 62.21608005869682,
+      "overlap": 12.32,
+      "cost": 12.1,
+      "elapsedMs": 6,
+      "selectedIds": "OP-07|OP-10|OP-13|OP-12"
+    },
+    {
+      "count": 6,
+      "algorithm": "elevation",
+      "coverage": 50.72,
+      "weightedCoverage": 52.1140156182083,
+      "overlap": 19.84,
+      "cost": 15.2,
+      "elapsedMs": 6,
+      "selectedIds": "OP-01|OP-02|OP-03|OP-04|OP-06|OP-08"
+    },
+    {
+      "count": 6,
+      "algorithm": "greedy",
+      "coverage": 71.84,
+      "weightedCoverage": 73.88260219567398,
+      "overlap": 28,
+      "cost": 19.4,
+      "elapsedMs": 5,
+      "selectedIds": "OP-07|OP-10|OP-13|OP-12|OP-16|OP-23"
+    },
+    {
+      "count": 6,
+      "algorithm": "greedy-swap",
+      "coverage": 72.64,
+      "weightedCoverage": 74.8077085518185,
+      "overlap": 23.52,
+      "cost": 19,
+      "elapsedMs": 8,
+      "selectedIds": "OP-07|OP-08|OP-13|OP-12|OP-16|OP-23"
+    }
+  ]
+}

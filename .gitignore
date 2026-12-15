@@ -1,0 +1,15 @@
+/dist/
+/worker/index.js
+/.openai/
+/runtime/
+/exports/
+/node_modules/
+.env
+.env.*
+!.env.example
+*.zip
+*.log
+.DS_Store
+Thumbs.db
+/tests/.data-*/
+/data/regions-dem-partial.json

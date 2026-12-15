@@ -1,0 +1,94 @@
+{
+  "type": "FeatureCollection",
+  "metadata": {
+    "synthetic": true,
+    "source": "离线合成示例",
+    "fetchedAt": "2026-10-21T11:29:52.065Z"
+  },
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "主峰北侧 01",
+        "source": "离线合成示例"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          103.57066666666667,
+          30.8995
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "山脊观测台 02",
+        "source": "离线合成示例"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          103.55199999999999,
+          30.908833333333334
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "溪谷东缘 03",
+        "source": "离线合成示例"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          103.58133333333333,
+          30.88083333333333
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "西岭高点 04",
+        "source": "离线合成示例"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          103.55199999999999,
+          30.8995
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "林道交汇 05",
+        "source": "离线合成示例"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          103.56266666666667,
+          30.904166666666665
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "南坡平台 06",
+        "source": "离线合成示例"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          103.568,
+          30.890166666666666
+        ]
+      }
+    }
+  ]
+}

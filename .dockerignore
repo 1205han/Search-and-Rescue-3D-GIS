@@ -1,0 +1,10 @@
+.git
+.env.*
+.openai
+exports
+worker
+.env
+runtime
+dist
+*.zip
+node_modules

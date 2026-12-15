@@ -1,0 +1,560 @@
+{
+  "type": "FeatureCollection",
+  "metadata": {
+    "synthetic": true
+  },
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "OP-01",
+        "name": "主峰北侧 01",
+        "lon": 103.57066666666667,
+        "lat": 30.8995,
+        "height": 8,
+        "cost": 1.7,
+        "slope": 10.1,
+        "status": "available",
+        "locked": false,
+        "source": "DEM 自动候选 / 坡度成本估计",
+        "selected": false
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          103.57066666666667,
+          30.8995
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "OP-02",
+        "name": "山脊观测台 02",
+        "lon": 103.55199999999999,
+        "lat": 30.908833333333334,
+        "height": 8,
+        "cost": 1.1,
+        "slope": 2.2,
+        "status": "available",
+        "locked": false,
+        "source": "DEM 自动候选 / 坡度成本估计",
+        "selected": false
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          103.55199999999999,
+          30.908833333333334
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "OP-03",
+        "name": "溪谷东缘 03",
+        "lon": 103.58133333333333,
+        "lat": 30.88083333333333,
+        "height": 8,
+        "cost": 1.6,
+        "slope": 8.5,
+        "status": "available",
+        "locked": false,
+        "source": "DEM 自动候选 / 坡度成本估计",
+        "selected": false
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          103.58133333333333,
+          30.88083333333333
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "OP-04",
+        "name": "西岭高点 04",
+        "lon": 103.55199999999999,
+        "lat": 30.8995,
+        "height": 8,
+        "cost": 3.6,
+        "slope": 38.4,
+        "status": "available",
+        "locked": false,
+        "source": "DEM 自动候选 / 坡度成本估计",
+        "selected": false
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          103.55199999999999,
+          30.8995
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "OP-05",
+        "name": "林道交汇 05",
+        "lon": 103.56266666666667,
+        "lat": 30.904166666666665,
+        "height": 8,
+        "cost": 1.3,
+        "slope": 5,
+        "status": "available",
+        "locked": false,
+        "source": "DEM 自动候选 / 坡度成本估计",
+        "selected": false
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          103.56266666666667,
+          30.904166666666665
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "OP-06",
+        "name": "南坡平台 06",
+        "lon": 103.568,
+        "lat": 30.890166666666666,
+        "height": 8,
+        "cost": 3.8,
+        "slope": 41.8,
+        "status": "available",
+        "locked": false,
+        "source": "DEM 自动候选 / 坡度成本估计",
+        "selected": false
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          103.568,
+          30.890166666666666
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "OP-07",
+        "name": "主峰北侧 07",
+        "lon": 103.544,
+        "lat": 30.88083333333333,
+        "height": 8,
+        "cost": 1.9,
+        "slope": 12.8,
+        "status": "available",
+        "locked": false,
+        "source": "DEM 自动候选 / 坡度成本估计",
+        "selected": true
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          103.544,
+          30.88083333333333
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "OP-08",
+        "name": "山脊观测台 08",
+        "lon": 103.55733333333333,
+        "lat": 30.91583333333333,
+        "height": 8,
+        "cost": 3.4,
+        "slope": 36,
+        "status": "available",
+        "locked": false,
+        "source": "DEM 自动候选 / 坡度成本估计",
+        "selected": false
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          103.55733333333333,
+          30.91583333333333
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "OP-09",
+        "name": "溪谷东缘 09",
+        "lon": 103.54666666666667,
+        "lat": 30.91583333333333,
+        "height": 8,
+        "cost": 3,
+        "slope": 29.7,
+        "status": "available",
+        "locked": false,
+        "source": "DEM 自动候选 / 坡度成本估计",
+        "selected": false
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          103.54666666666667,
+          30.91583333333333
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "OP-10",
+        "name": "西岭高点 10",
+        "lon": 103.57600000000001,
+        "lat": 30.906499999999998,
+        "height": 8,
+        "cost": 3.8,
+        "slope": 42,
+        "status": "available",
+        "locked": false,
+        "source": "DEM 自动候选 / 坡度成本估计",
+        "selected": true
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          103.57600000000001,
+          30.906499999999998
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "OP-11",
+        "name": "林道交汇 11",
+        "lon": 103.57866666666666,
+        "lat": 30.890166666666666,
+        "height": 8,
+        "cost": 1.7,
+        "slope": 10.7,
+        "status": "available",
+        "locked": false,
+        "source": "DEM 自动候选 / 坡度成本估计",
+        "selected": false
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          103.57866666666666,
+          30.890166666666666
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "OP-12",
+        "name": "南坡平台 12",
+        "lon": 103.57066666666667,
+        "lat": 30.88083333333333,
+        "height": 8,
+        "cost": 2.7,
+        "slope": 25.8,
+        "status": "available",
+        "locked": false,
+        "source": "DEM 自动候选 / 坡度成本估计",
+        "selected": true
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          103.57066666666667,
+          30.88083333333333
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "OP-13",
+        "name": "主峰北侧 13",
+        "lon": 103.544,
+        "lat": 30.904166666666665,
+        "height": 8,
+        "cost": 3.7,
+        "slope": 40.6,
+        "status": "available",
+        "locked": false,
+        "source": "DEM 自动候选 / 坡度成本估计",
+        "selected": true
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          103.544,
+          30.904166666666665
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "OP-14",
+        "name": "山脊观测台 14",
+        "lon": 103.54933333333334,
+        "lat": 30.890166666666666,
+        "height": 8,
+        "cost": 1.1,
+        "slope": 1.8,
+        "status": "available",
+        "locked": false,
+        "source": "DEM 自动候选 / 坡度成本估计",
+        "selected": false
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          103.54933333333334,
+          30.890166666666666
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "OP-15",
+        "name": "溪谷东缘 15",
+        "lon": 103.55466666666666,
+        "lat": 30.88083333333333,
+        "height": 8,
+        "cost": 1.8,
+        "slope": 12.7,
+        "status": "available",
+        "locked": false,
+        "source": "DEM 自动候选 / 坡度成本估计",
+        "selected": false
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          103.55466666666666,
+          30.88083333333333
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "OP-16",
+        "name": "西岭高点 16",
+        "lon": 103.58133333333333,
+        "lat": 30.8995,
+        "height": 8,
+        "cost": 4.3,
+        "slope": 49.2,
+        "status": "available",
+        "locked": false,
+        "source": "DEM 自动候选 / 坡度成本估计",
+        "selected": false
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          103.58133333333333,
+          30.8995
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "OP-17",
+        "name": "林道交汇 17",
+        "lon": 103.56,
+        "lat": 30.89483333333333,
+        "height": 8,
+        "cost": 3,
+        "slope": 30,
+        "status": "available",
+        "locked": false,
+        "source": "DEM 自动候选 / 坡度成本估计",
+        "selected": false
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          103.56,
+          30.89483333333333
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "OP-18",
+        "name": "南坡平台 18",
+        "lon": 103.57600000000001,
+        "lat": 30.873833333333334,
+        "height": 8,
+        "cost": 3.6,
+        "slope": 38.4,
+        "status": "available",
+        "locked": false,
+        "source": "DEM 自动候选 / 坡度成本估计",
+        "selected": false
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          103.57600000000001,
+          30.873833333333334
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "OP-19",
+        "name": "主峰北侧 19",
+        "lon": 103.58666666666667,
+        "lat": 30.873833333333334,
+        "height": 8,
+        "cost": 2.7,
+        "slope": 25.8,
+        "status": "available",
+        "locked": false,
+        "source": "DEM 自动候选 / 坡度成本估计",
+        "selected": false
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          103.58666666666667,
+          30.873833333333334
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "OP-20",
+        "name": "山脊观测台 20",
+        "lon": 103.58933333333334,
+        "lat": 30.8855,
+        "height": 8,
+        "cost": 3.4,
+        "slope": 36.6,
+        "status": "available",
+        "locked": false,
+        "source": "DEM 自动候选 / 坡度成本估计",
+        "selected": false
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          103.58933333333334,
+          30.8855
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "OP-21",
+        "name": "溪谷东缘 21",
+        "lon": 103.53866666666666,
+        "lat": 30.911166666666666,
+        "height": 8,
+        "cost": 2.1,
+        "slope": 17,
+        "status": "available",
+        "locked": false,
+        "source": "DEM 自动候选 / 坡度成本估计",
+        "selected": false
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          103.53866666666666,
+          30.911166666666666
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "OP-22",
+        "name": "西岭高点 22",
+        "lon": 103.54133333333333,
+        "lat": 30.871499999999997,
+        "height": 8,
+        "cost": 2.9,
+        "slope": 28.3,
+        "status": "available",
+        "locked": false,
+        "source": "DEM 自动候选 / 坡度成本估计",
+        "selected": false
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          103.54133333333333,
+          30.871499999999997
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "OP-23",
+        "name": "林道交汇 23",
+        "lon": 103.568,
+        "lat": 30.911166666666666,
+        "height": 8,
+        "cost": 3,
+        "slope": 30.1,
+        "status": "available",
+        "locked": false,
+        "source": "DEM 自动候选 / 坡度成本估计",
+        "selected": false
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          103.568,
+          30.911166666666666
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "OP-24",
+        "name": "南坡平台 24",
+        "lon": 103.53866666666666,
+        "lat": 30.887833333333333,
+        "height": 8,
+        "cost": 2.5,
+        "slope": 22.9,
+        "status": "available",
+        "locked": false,
+        "source": "DEM 自动候选 / 坡度成本估计",
+        "selected": false
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          103.53866666666666,
+          30.887833333333333
+        ]
+      }
+    }
+  ]
+}
